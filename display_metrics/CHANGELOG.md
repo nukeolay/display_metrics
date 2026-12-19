@@ -1,3 +1,6 @@
+## 2.7.1
+* Updated `display_metrics_android` to ^1.1.1 to fix compatibility with Android Gradle Plugin 9 projects using built-in Kotlin ([#33](https://github.com/nukeolay/display_metrics/issues/33)).
+
 ## 2.7.0
 * Added iPhone Duo support (foldable, inner and outer display) (thanks @Tilmanfs95, [#39](https://github.com/nukeolay/display_metrics/pull/39))
 

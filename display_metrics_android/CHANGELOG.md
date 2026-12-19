@@ -1,3 +1,9 @@
+## 1.1.2
+* Removed the deprecated `package` attribute from AndroidManifest.xml.
+* Modernized the Android example's Gradle configuration.
+
+Thanks to @Tilmanfs95 for the improvements proposed in [#38](https://github.com/nukeolay/display_metrics/pull/38).
+
 ## 1.1.1
 * Fixed compatibility with AGP 9 projects using built-in Kotlin by migrating the Android implementation to Java ([#33](https://github.com/nukeolay/display_metrics/issues/33)). The minimum Flutter, Dart, and Android SDK versions are unchanged.
 
